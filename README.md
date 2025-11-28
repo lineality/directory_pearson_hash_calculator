@@ -1,0 +1,1 @@
+# directory_pearson_hash_calculator
